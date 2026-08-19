@@ -11,6 +11,8 @@ import {
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ReviewsSection from "@/components/ReviewsSection";
+import MapSection from "@/components/MapSection";
 import {
   Accordion,
   AccordionContent,
@@ -307,6 +309,17 @@ function App() {
                 </a>
               ))}
             </div>
+          </div>
+
+          {/* Werkgebied kaart */}
+          <MapSection />
+
+          {/* Reviews */}
+          <div className="max-w-4xl mx-auto mb-12 md:mb-16">
+            <h2 className="text-xl md:text-2xl font-heading font-bold text-foreground mb-6 text-center">
+              Wat klanten in Genk over ons zeggen
+            </h2>
+            <ReviewsSection />
           </div>
 
           {/* Slot-CTA */}
