@@ -51,9 +51,20 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-10 pt-6 border-t border-primary-foreground/10 flex flex-col sm:flex-row justify-between gap-3 text-xs text-primary-foreground/40 font-body">
+        <div className="mt-10 pt-6 border-t border-primary-foreground/10 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-primary-foreground/40 font-body">
           <span>© {new Date().getFullYear()} Riory BV — Ontstoppingsdienst Genk. Onderdeel van riory.be.</span>
           <span>Bilzen-Hoeselt, Limburg, België</span>
+        </div>
+
+        <div className="mt-4 flex justify-center sm:justify-end">
+          <a
+            href="https://solynglobal.be/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-primary-foreground/15 text-primary-foreground/50 text-xs font-body hover:text-primary hover:border-primary/40 transition-colors"
+          >
+            Created by Solyn Global
+          </a>
         </div>
       </div>
     </footer>
