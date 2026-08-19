@@ -13,6 +13,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ReviewsSection from "@/components/ReviewsSection";
 import MapSection from "@/components/MapSection";
+import StickyCallBar from "@/components/StickyCallBar";
 import {
   Accordion,
   AccordionContent,
@@ -117,7 +118,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <section className="pt-20 md:pt-24 pb-16 md:pb-20 bg-background min-h-screen">
+      <section className="pt-20 md:pt-24 pb-24 md:pb-20 bg-background min-h-screen">
         <div className="section-container px-4 md:px-8">
           {/* Hero */}
           <div className="relative rounded-xl overflow-hidden bg-charcoal p-6 md:p-12 mb-8 md:mb-12">
@@ -347,6 +348,7 @@ function App() {
         </div>
       </section>
       <Footer />
+      <StickyCallBar />
     </>
   );
 }
