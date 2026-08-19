@@ -35,7 +35,7 @@ import fotoRegenput from "@/assets/refs/regenput-1.webp";
 const genk = {
   city: "Genk",
   postalCode: "3600",
-  h1: "Ontstoppingsdienst Genk — 24/7 Riool Verstopt? Wij Zijn er",
+  h1: "Ontstoppingsdienst Genk ➤ 24/7 Riool Verstopt? Wij Zijn er",
   introParagraphs: [
     "Riool verstopt in Genk? Snel en vakkundig opgelost door Riory.",
     "Een verstopte WC, een gootsteen die niet meer doorloopt of water dat omhoog komt in de douche? Niets is vervelender dan een rioolprobleem in huis. Riory is uw lokale ontstoppingsdienst in Genk. Met professionele hogedrukapparatuur en camerainspectie sporen we de oorzaak snel op en maken we uw leidingen weer volledig vrij.",
